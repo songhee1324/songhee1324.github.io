@@ -1,11 +1,59 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Sushi House</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+<div class="screen">
+
+    <!-- 가게 이름 -->
+    <h1>SUSHI HOUSE</h1>
+
+    <!-- 포스터 -->
+    <a href="#popup" class="poster">
+        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=500" alt="스시 포스터">
+    </a>
+
+    <!-- 가게 주인 -->
+    <div class="owner">
+        <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?w=500" alt="가게 주인">
+    </div>
+
+    <!-- 테이블 -->
+    <div class="table">
+
+        <!-- 메뉴판 -->
+        <a href="#" class="menu">MENU</a>
+
+        <!-- 말걸기 -->
+        <div class="talk">
+            <input type="checkbox" id="talk">
+            <label for="talk">말걸기</label>
+            <p>어서오세요! 무엇을 드시겠어요?</p>
+        </div>
+
+    </div>
+
+    <!-- 스시 정보 팝업 -->
+    <div id="popup">
+        <div class="popup-box">
+            <a href="#" class="close">×</a>
+            <h2>ABOUT SUSHI</h2>
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=500" alt="초밥">
+            <h3>초밥 (SUSHI)</h3>
+            <p>
+                초밥은 식초로 간을 한 밥 위에
+                신선한 생선이나 해산물을 올려 만드는
+                일본의 대표적인 음식입니다.
+            </p>
+        </div>
+    </div>
+
+</div>
+
 </body>
 </html>
